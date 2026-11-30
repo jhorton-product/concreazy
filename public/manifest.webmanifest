@@ -1,0 +1,16 @@
+{
+  "name": "Concreazy",
+  "short_name": "Concreazy",
+  "description": "Concrete orders and float for the day",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d9dbd8",
+  "theme_color": "#1f2a30",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
