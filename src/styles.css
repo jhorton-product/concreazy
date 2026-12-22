@@ -4,7 +4,7 @@
   --ink: #1f2a30; /* wet slate */
   --ink-soft: #55636b;
   --line: #b7bcb8;
-  --hivis: #f2c200; /* site yellow */
+  --hivis: #f28a00; /* site orange */
   --rust: #a23d1c;
   --cured: #2a6b4a;
 
@@ -502,7 +502,7 @@ input:focus {
   height: 48px;
   border-top: 2px solid var(--ink);
   border-bottom: 2px solid var(--ink);
-  background: rgba(242, 194, 0, 0.22);
+  background: rgba(242, 138, 0, 0.22);
   pointer-events: none;
 }
 
